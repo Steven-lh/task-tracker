@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Ocultar scrollbar en Firefox */
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+}

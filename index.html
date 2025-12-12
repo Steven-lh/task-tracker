@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Task Tracker</title>
+        <link rel="stylesheet" href="./assets/output.css">
+    </head>
+    <body class="flex justify-center items-center h-dvh w-dvw">
+        <main class="h-[80%] w-[60%] border rounded-2xl p-4">
+            <header class="flex flex-col font-extrabold text-center text-4xl">
+                <h1>Task tracker</h1>
+            </header>
+            <section class="flex flex-col w-[90%] h-[90%] mt-6 mx-auto items-center">
+                <form id="task-form" class="flex border items-center justify-between w-[90%] h-14">
+                    <input
+                        type="text"
+                        placeholder="Write your task..."
+                        id="task-input"
+                        class="w-full h-12 p-3 rounded-xl text-2xl z-10 bg-white outline-none"
+                        required
+                    >
+                    <button class="w-15 h-full">
+                        <svg class="border rounded-xl text-white bg-black h-full w-full" viewBox="0 0 70 20">
+                            <use
+                                href="./assets/sprites.svg#enter"
+                                width="30"z
+                                height="30"
+                                x="20"
+                                y="-5"
+                            ></use>
+                        </svg>
+                    </button>
+                </form>
+                <div class="w-full h-full mt-3 overflow-scroll no-scrollbar" id="dynamic-task"></div>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
